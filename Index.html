@@ -14,7 +14,7 @@
         <nav class="navbar">
             <a href="#home">Home</a>
             <a href="#about">About</a>
-            <a href="#services">Services</a>
+            <a href="services.html">Services</a>
             <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
         </nav>
@@ -49,7 +49,8 @@
             </div>
 
             <div class="btn-group">
-                <a href="#" class="btn">Hire</a>
+                <!-- Put your PDF in the same folder as index.html with this exact name -->
+                <a href="Juliana-Macasieb-Resume.pdf" download="RESUME MACASIEB.pdf" class="btn">Hire</a>
                 <a href="#contact" class="btn">Contact</a>
             </div>
         </div>
@@ -69,49 +70,12 @@
             <h2>About <span>Me</span></h2>
             <p>
                Hi there! 👋
-                I'm a student currently pursuing my education in Bachelor of Science in Information Technology.
+                I'm a student currently pursuing my education in STI College Cubao, 
+                taking up Bachelor of Science in Information Technology.
                 I'm on a journey to become a Full-Stack Web Developer, passionate about building hardware integrations, smart devices, and applications that make a difference. 
                 I love learning new technologies and turning ideas into reality through clean, interactive code.
             </p>
-            <a href="#" class="btn">Read More</a>
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section class="services" id="services">
-        <h2 class="heading">Services</h2>
-        <div class="services-container">
-            <div class="service-box">
-                <div class="service-info">
-                    <i class="bx bx-code"></i>
-                    <h4>Frontend Development</h4>
-                    <p>I specialize in creating responsive, modern, and visually stunning web environments using modern frameworks.</p>
-                </div>
-            </div>
-
-            <div class="service-box">
-                <div class="service-info">
-                    <i class="bx bx-code-curly"></i>
-                    <h4>Backend Development</h4>
-                    <p>I specialize in building secure data integration layouts, backend storage configurations, and robust web tools.</p>
-                </div>
-            </div>
-
-            <div class="service-box">
-                <div class="service-info">
-                    <i class="bx bx-robot"></i>
-                    <h4>IoT & Hardware Integration</h4>
-                    <p>I specialize in microcontrollers, RFID attendance systems, and custom smart device design.</p>
-                </div>
-            </div>
-
-            <div class="service-box">
-                <div class="service-info">
-                    <i class="bx bxl-adobe"></i>
-                    <h4>Photography & Videography</h4>
-                    <p>I capture professional visual designs, high-fidelity media, and creative conceptual aesthetics.</p>
-                </div>
-            </div>
+            <a href="services.html" class="btn">View Services</a>
         </div>
     </section>
 
@@ -120,23 +84,23 @@
         <h2 class="heading">Projects</h2>
 
         <div class="projects-box">
-            <div class="project-card">
+            <div class="project-card" data-title="RFID Student Attendance System" data-text="An automated attendance system that scans student RFID cards and logs attendance in real time to Google Sheets.">
                 <img src="project1.jpg" alt="RFID Project">
                 <h3>RFID Student Attendance System</h3>
                 <p>Automated real-time attendance logging system connected securely to Google Sheets services.</p>
                 <div class="btn">Review Project</div>
             </div>
 
-            <div class="project-card">
+            <div class="project-card" data-title="Personal Portfolio" data-text="This website: a dynamic, responsive portfolio built to showcase my skills, services and projects.">
                 <img src="project2.png" alt="Personal Website">
                 <h3>Personal Portfolio</h3>
                 <p>A dynamic, beautiful web landscape styled meticulously to express my development identity.</p>
                 <div class="btn">Review Project</div>
             </div>
 
-            <div class="project-card">
+            <div class="project-card" data-title="Website I made for her" data-text="A personalized website created to showcase our journey and special moments together.">
                 <img src="project3.jpg" alt="Lyrical Display Hardware">
-                <h3>Website I made for her</h3>
+                <h3>Website I made for my Ex</h3>
                 <p>A personalized website created to showcase our journey and special moments together.</p>
                 <div class="btn">Review Project</div>
             </div>
@@ -150,16 +114,16 @@
         <form action="https://formspree.io/f/xbdazlve" method="POST">
             <div class="input-group">
                 <div class="input-box">
-                    <input type="text" placeholder="Full Name" required>
+                    <input type="text" name="name" placeholder="Full Name" required>
                 </div>
                 <div class="input-box">
-                    <input type="email" placeholder="Email Address" required>
+                    <input type="email" name="email" placeholder="Email Address" required>
                 </div>
                 <div class="input-box">
-                    <input type="text" placeholder="Subject" required>
+                    <input type="text" name="subject" placeholder="Subject" required>
                 </div>
                 <div class="input-box">
-                    <input type="number" placeholder="Mobile Number" required>
+                    <input type="number" name="mobile" placeholder="Mobile Number" required>
                 </div>
             </div>
 
@@ -175,7 +139,7 @@
         <div class="footer-content">
             <ul class="footer-links">
                 <li><a href="#">FAQs</a></li>
-                <li><a href="#services">Services</a></li>
+                <li><a href="services.html">Services</a></li>
                 <li><a href="#about">About Me</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
@@ -183,6 +147,15 @@
             <p class="copyright">Copyright © 2026 Juliana Macasieb. All rights reserved.</p>
         </div>
     </footer>
+
+    <!-- Popup Modal -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h3 id="modal-title"></h3>
+            <p id="modal-text"></p>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>
