@@ -12,6 +12,8 @@
 <link rel="stylesheet" href="home.css">
 <link rel="stylesheet" href="shared.css">
 <link rel="icon" type="image/png" href="logo.png">
+<link rel="stylesheet" href="theme.css">
+<script src="theme.js"></script>
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -43,6 +45,13 @@
   </nav>
 
   <div class="side-foot">
+    <button class="theme-switch" id="themeSwitch" type="button" role="switch" aria-checked="true">
+      <span>Dark mode</span>
+      <span class="theme-track" aria-hidden="true">
+        <i class="bx bx-sun"></i><i class="bx bx-moon"></i>
+        <span class="theme-thumb"><i class="bx bx-sun"></i><i class="bx bx-moon"></i></span>
+      </span>
+    </button>
     <button class="tool" id="openCmd" type="button" aria-label="Open command menu">
       <span><i class="bx bx-search"></i>Ask anything</span>
       <span class="keys"><kbd>Alt</kbd><kbd>K</kbd></span>

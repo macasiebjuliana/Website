@@ -151,8 +151,8 @@ function drawChart() {
   g.beginPath(); samples.forEach((v, i) => i ? g.lineTo(X(i), Y(v)) : g.moveTo(X(i), Y(v)));
   g.lineTo(X(n - 1), H - 18); g.lineTo(X(0), H - 18); g.closePath(); g.fillStyle = grad; g.fill();
   g.beginPath(); samples.forEach((v, i) => i ? g.lineTo(X(i), Y(v)) : g.moveTo(X(i), Y(v)));
-  g.strokeStyle = '#D59EFA'; g.lineWidth = 2.5; g.shadowColor = '#AB3DF5'; g.shadowBlur = 10; g.stroke(); g.shadowBlur = 0;
-  g.fillStyle = '#8f7fab'; g.font = '11px JetBrains Mono, monospace'; g.fillText('wpm over time', 6, 12);
+  g.strokeStyle = getComputedStyle(document.documentElement).getPropertyValue('--p2').trim(); g.lineWidth = 2.5; g.shadowColor = '#AB3DF5'; g.shadowBlur = 10; g.stroke(); g.shadowBlur = 0;
+  g.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--mute').trim(); g.font = '11px JetBrains Mono, monospace'; g.fillText('wpm over time', 6, 12);
 }
 
 function showBest() {

@@ -12,6 +12,8 @@
 <link rel="stylesheet" href="services.css">
 <link rel="stylesheet" href="shared.css">
 <script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="theme.css">
+<script src="theme.js"></script>
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -51,6 +53,13 @@
   </nav>
 
   <div class="side-foot">
+    <button class="theme-switch" id="themeSwitch" type="button" role="switch" aria-checked="true">
+      <span>Dark mode</span>
+      <span class="theme-track" aria-hidden="true">
+        <i class="bx bx-sun"></i><i class="bx bx-moon"></i>
+        <span class="theme-thumb"><i class="bx bx-sun"></i><i class="bx bx-moon"></i></span>
+      </span>
+    </button>
     <button class="tool" id="openType" type="button">
       <span><i class="bx bx-keyboard"></i>Typing test</span>
       <span class="keys"><kbd>Alt</kbd><kbd>J</kbd></span>

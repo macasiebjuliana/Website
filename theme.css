@@ -1,0 +1,49 @@
+/* theme.css - theme slider + light theme. Load it AFTER the other stylesheets. */
+
+/* ---------- slider ---------- */
+.theme-switch{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:6px 10px;
+  border:0;background:none;color:var(--mute);font:inherit;font-size:13.5px;cursor:pointer}
+.theme-switch:hover{color:var(--text)}
+.theme-track{position:relative;display:flex;align-items:center;justify-content:space-between;width:54px;height:28px;padding:0 7px;
+  border:1px solid var(--line2);border-radius:99px;background:rgba(171,61,245,.1);font-size:14px;color:var(--p2)}
+.theme-thumb{position:absolute;top:2px;left:2px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;
+  background:var(--p);color:#fff;transition:transform .25s ease}
+.theme-switch[aria-checked="true"] .theme-thumb{transform:translateX(26px)}
+.theme-thumb .bx-moon,.theme-switch[aria-checked="true"] .theme-thumb .bx-sun{display:none}
+.theme-switch[aria-checked="true"] .theme-thumb .bx-moon{display:block}
+@media (prefers-reduced-motion:reduce){.theme-thumb{transition:none}}
+
+/* ---------- light theme ---------- */
+:root{color-scheme:dark}
+:root[data-theme="light"]{
+  color-scheme:light;
+  --bg:#faf7ff; --bg2:#ffffff; --line:rgba(112,36,176,.18); --line2:rgba(112,36,176,.4);
+  --p:#8b22d6; --p2:#6d1cab; --text:#1d1130; --mute:#63557a; --bad:#c01d45;
+}
+:root[data-theme="light"] .side{background:rgba(255,255,255,.85)}
+:root[data-theme="light"] .topbar,
+:root[data-theme="light"] header{background:rgba(255,255,255,.85)}
+@media (max-width:900px){:root[data-theme="light"] .side{background:rgba(255,255,255,.98)}}
+
+/* text that was hard-coded light lavender */
+:root[data-theme="light"] :is(.intro,.lead,.msg,.cform-head p:last-child){color:#3d2d57}
+:root[data-theme="light"] #pmD{color:#3d2d57!important}
+
+/* white text on purple fills */
+:root[data-theme="light"] :is(.btn,.btn.ghost:hover,.socials a:hover,.stack span:hover,.toast,.modes button.on){color:#fff}
+:root[data-theme="light"] .btn:hover{color:var(--p2)}
+:root[data-theme="light"] .btn.ghost{color:var(--p2)}
+:root[data-theme="light"] .btn.ghost:hover{color:#fff}
+:root[data-theme="light"] kbd{border-color:var(--line2)}
+:root[data-theme="light"] .btn kbd{border-color:rgba(255,255,255,.6)}
+:root[data-theme="light"] .dot{background:#15924a}
+
+/* cards and overlays that had dark fills */
+:root[data-theme="light"] .cform{background:linear-gradient(130deg,rgba(171,61,245,.08),#fff)}
+:root[data-theme="light"] .stage{background:rgba(255,255,255,.85)}
+:root[data-theme="light"] .result{background:linear-gradient(145deg,rgba(171,61,245,.1),#fff)}
+:root[data-theme="light"] .tt{background:rgba(250,247,255,.96)}
+:root[data-theme="light"] .tt-text{color:rgba(99,85,122,.55)}
+:root[data-theme="light"] .tt-text .c.ok{color:var(--text)}
+:root[data-theme="light"] .tt-text .c.bad{color:var(--bad)}
+:root[data-theme="light"] :is(.key.next,.key.hit){color:var(--text)}
