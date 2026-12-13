@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0714">
+<meta name="description" content="Juliana Macasieb - BSIT student, aspiring full-stack developer and photographer.">
+<title>Juliana Macasieb</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="shared.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<!-- Mobile top bar -->
+<div class="topbar">
+  <a href="#top" class="brand">Juliana <b>Macasieb</b></a>
+  <button class="icon-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="side"><i class="bx bx-menu"></i></button>
+</div>
+<div class="scrim" id="scrim"></div>
+
+<!-- Left sidebar -->
+<aside class="side" id="side" aria-label="Site navigation">
+  <a href="#top" class="brand">Juliana <b>Macasieb</b></a>
+
+  <nav class="nav-group" aria-label="Main" style="margin-top:14px">
+    <a class="nav-link on" href="#top" data-spy="top"><i class="bx bx-home-alt"></i>Home</a>
+    <a class="nav-link" href="#projects" data-spy="projects"><i class="bx bx-folder"></i>Projects</a>
+    <a class="nav-link" href="#photography" data-spy="photography"><i class="bx bx-camera"></i>Photography</a>
+    <a class="nav-link" href="#services" data-spy="services"><i class="bx bx-briefcase-alt-2"></i>Services</a>
+    <a class="nav-link" href="#contact" data-spy="contact"><i class="bx bx-envelope"></i>Contact</a>
+  </nav>
+
+  <nav class="nav-group" aria-label="More about me">
+    <a class="nav-link plain" href="#experience" data-spy="experience">Experience</a>
+    <a class="nav-link plain" href="#stack" data-spy="stack">Stack</a>
+    <a class="nav-link plain" href="#github" data-spy="github">GitHub</a>
+    <a class="nav-link plain" href="resume-macasieb.pdf" download="resume-macasieb.pdf">Resume</a>
+  </nav>
+
+  <div class="side-foot">
+    <button class="tool" id="openCmd" type="button" aria-label="Open command menu">
+      <span><i class="bx bx-search"></i>Ask anything</span>
+      <span class="keys"><kbd>Alt</kbd><kbd>K</kbd></span>
+    </button>
+    <button class="tool" id="openType" type="button">
+      <span><i class="bx bx-keyboard"></i>Typing test</span>
+      <span class="keys"><kbd>Alt</kbd><kbd>J</kbd></span>
+    </button>
+
+    <div class="socials">
+      <a href="https://github.com/macasiebjuliana" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+      <a href="https://linkedin.com/julianamacasieb" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+      <a href="https://instagram.com/simplyjeyms_" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bx bxl-instagram"></i></a>
+      <a href="https://www.facebook.com/jm.macasieb.77" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bx bxl-facebook"></i></a>
+    </div>
+
+    <a class="btn full" href="#contact"><i class="bx bx-send"></i>Hire me</a>
+  </div>
+</aside>
+
+<div class="page-shell">
+
+<main class="wrap" id="top">
+  <!-- Hero -->
+  <div class="hero rv">
+    <div class="avatar"><img src="image1.jpg" alt="Juliana Macasieb"></div>
+    <div>
+      <div class="status"><span class="dot"></span>open to opportunities</div>
+      <h1>Juliana <span>Macasieb</span></h1>
+      <div class="role mono">&gt; <b id="typed"></b><span class="caret"></span></div>
+    </div>
+  </div>
+
+  <p class="intro rv">I'm a <em>BSIT student at STI College Cubao</em> on my way to becoming a full-stack developer. I love building <em>embedded systems, smart devices</em> and clean, interactive web apps, and I shoot photos on the side.</p>
+
+  <div class="socials rv">
+    <a href="https://github.com/macasiebjuliana" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+    <a href="https://linkedin.com/julianamacasieb" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+    <a href="https://instagram.com/simplyjeyms_" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bx bxl-instagram"></i></a>
+    <a href="https://www.facebook.com/jm.macasieb.77" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bx bxl-facebook"></i></a>
+  </div>
+  <div class="badges rv"><span class="badge">STI College Cubao</span><span class="badge">BS Information Technology</span><span class="badge">Embedded + Web</span></div>
+
+  <div class="stats rv">
+    <div class="stat"><b data-count="3">0</b><span>projects built</span></div>
+    <div class="stat"><b data-count="10" data-plus="1">0</b><span>technologies</span></div>
+    <div class="stat"><b data-count="1">0</b><span>goal: full-stack</span></div>
+  </div>
+
+  <div class="promo rv">
+    <div><h3>Want the full picture?</h3><p>Grab my resume and see what I can bring to your team.</p></div>
+    <a class="btn" href="resume-macasieb.pdf" download="resume-macasieb.pdf"><i class="bx bx-download"></i>Download resume</a>
+  </div>
+
+  <!-- 01 -->
+  <section class="s" id="projects">
+    <div class="sh rv"><span class="n">01</span><h2>Projects</h2><a href="https://github.com/macasiebjuliana" target="_blank" rel="noopener noreferrer">view all →</a></div>
+    <div class="rv">
+      <div class="proj" data-t="RFID Student Attendance System" data-d="An automated attendance system that scans student RFID cards and logs attendance in real time to Google Sheets.">
+        <img src="project1.jpg" alt="" onerror="this.style.visibility='hidden'">
+        <div><h3>RFID Student Attendance System</h3><p>Real-time attendance logging connected to Google Sheets.</p><div class="tags"><span class="tag">RFID</span><span class="tag">ESP32</span><span class="tag">Google Sheets</span></div></div><i class="bx bx-up-arrow-alt" style="transform:rotate(45deg)"></i>
+      </div>
+      <div class="proj" data-t="Personal Portfolio" data-d="This website: a responsive portfolio built to showcase my skills, services and projects.">
+        <img src="project2.png" alt="" onerror="this.style.visibility='hidden'">
+        <div><h3>Personal Portfolio</h3><p>A responsive, animated site that expresses my developer identity.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div></div><i class="bx bx-up-arrow-alt" style="transform:rotate(45deg)"></i>
+      </div>
+      <div class="proj" data-t="Personalized Memory Website" data-d="A personalized website created to showcase a journey and special moments together.">
+        <img src="project3.jpg" alt="" onerror="this.style.visibility='hidden'">
+        <div><h3>Personalized Memory Website</h3><p>A personal site made to showcase a journey and special moments.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span></div></div><i class="bx bx-up-arrow-alt" style="transform:rotate(45deg)"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 -->
+  <section class="s" id="photography">
+    <div class="sh rv"><span class="n">02</span><h2>Photography</h2><a href="https://instagram.com/simplyjeyms_" target="_blank" rel="noopener noreferrer">@simplyjeyms_ →</a></div>
+    <div class="gal rv" id="gal"></div>
+  </section>
+
+  <!-- 03 -->
+  <section class="s" id="experience">
+    <div class="sh rv"><span class="n">03</span><h2>Experience</h2></div>
+    <div class="tl rv">
+      <div class="it"><span class="when">NOW</span><h3>BS Information Technology</h3><p>STI College Cubao. Focused on programming, embedded systems and web development.</p></div>
+      <div class="it"><span class="when">PROJECT</span><h3>RFID Student Attendance System</h3><p>Built hardware and software that logs attendance to Google Sheets in real time.</p></div>
+      <div class="it"><span class="when">ONGOING</span><h3>Photography</h3><p>Capturing portraits, nature, street and events, with care for light and color.</p></div>
+    </div>
+  </section>
+
+  <!-- 04 -->
+  <section class="s" id="stack">
+    <div class="sh rv"><span class="n">04</span><h2>Stack</h2></div>
+    <div class="stack rv"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span><span>Python</span><span>Arduino</span><span>ESP32</span><span>Git &amp; GitHub</span><span>Google Sheets API</span></div>
+  </section>
+
+  <!-- 05 -->
+  <section class="s" id="services">
+    <div class="sh rv"><span class="n">05</span><h2>Services</h2><a href="services.html">all services →</a></div>
+    <div class="svc rv">
+      <a href="services.html"><i class="bx bx-code-alt"></i><h3>Web Development</h3><p>Responsive sites and web apps.</p></a>
+      <a href="services.html"><i class="bx bx-chip"></i><h3>IoT &amp; Embedded</h3><p>Smart devices and RFID systems.</p></a>
+      <a href="services.html"><i class="bx bx-server"></i><h3>Backend &amp; Databases</h3><p>PHP, MySQL and integrations.</p></a>
+      <a href="services.html"><i class="bx bx-camera"></i><h3>Photography</h3><p>Portraits, events, nature, street.</p></a>
+    </div>
+  </section>
+
+  <!-- 06 -->
+  <section class="s" id="github">
+    <div class="sh rv"><span class="n">06</span><h2>GitHub</h2><a href="https://github.com/macasiebjuliana" target="_blank" rel="noopener noreferrer">@macasiebjuliana →</a></div>
+    <div class="repos rv" id="repos"><div class="repo"><span>Loading repositories...</span></div></div>
+  </section>
+
+  <!-- 07 -->
+  <section class="s hello" id="contact">
+    <div class="sh rv"><span class="n">07</span><h2>Contact</h2></div>
+    <div class="rv">
+      <h2>say hello</h2>
+      <p>Have a project, a question, or just want to connect? Send me a message.</p>
+      <div class="mail" id="mail"><code id="mailText"></code><button class="btn ghost" id="copyMail"><i class="bx bx-copy"></i>Copy</button><a class="btn ghost" id="openMail"><i class="bx bx-envelope"></i>Open mail</a></div>
+      <form action="https://formspree.io/f/xbdazlve" method="POST">
+        <input type="text" name="name" placeholder="Full name" required>
+        <input type="email" name="email" placeholder="Email address" required>
+        <input class="full" type="text" name="subject" placeholder="Subject" required>
+        <textarea class="full" name="message" rows="6" placeholder="Your message..." required></textarea>
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+        <div class="full"><button class="btn" type="submit"><i class="bx bx-send"></i>Send message</button></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="links"><a href="#projects">Projects</a><a href="#photography">Photography</a><a href="services.html">Services</a><a href="#contact">Contact</a></div>
+    <p>Copyright © 2026 Juliana Macasieb. All rights reserved.</p>
+  </div>
+</footer>
+</div>
+
+<!-- Command menu -->
+<div class="ov" id="cmd"><div class="box cmd">
+  <input id="cmdInput" type="text" placeholder="Jump to... (try 'photo', 'projects', 'hire')" autocomplete="off">
+  <ul id="cmdList"></ul>
+</div></div>
+
+<!-- Typing test overlay -->
+<div class="tt" id="tt" role="dialog" aria-modal="true" aria-label="Typing test" aria-hidden="true">
+  <button class="tt-x" id="ttX" type="button" aria-label="Close typing test"><i class="bx bx-x"></i></button>
+  <div class="tt-inner">
+    <div class="tt-stats mono" aria-live="off">
+      <div><b id="ttWpm">0</b><span>wpm</span></div>
+      <div><b id="ttAcc">100</b><em>%</em><span>acc</span></div>
+      <div><b id="ttTime">0</b><em>s</em><span>time</span></div>
+    </div>
+
+    <div class="tt-text mono" id="ttText"></div>
+    <p class="tt-done" id="ttDone" hidden></p>
+    <input id="ttInput" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Type the text shown">
+
+    <div class="kb" id="kb" aria-hidden="true"></div>
+
+    <div class="tt-hints mono">
+      <button type="button" id="ttRestart"><kbd>tab</kbd>restart</button>
+      <button type="button" id="ttClose"><kbd>esc</kbd>close</button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal / lightbox -->
+<div class="ov" id="pm"><div class="box" style="padding:28px"><h3 id="pmT" style="color:var(--p2);font-size:22px;margin-bottom:10px"></h3><p id="pmD" style="color:#d6c8ea"></p></div></div>
+<div class="ov lb" id="lb"><img id="lbImg" alt=""></div>
+<div class="toast" id="toast"></div>
+
+<script src="shared.js"></script>
+<script src="home.js"></script>
+</body>
+</html>

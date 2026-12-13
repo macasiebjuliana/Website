@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0714">
+<title>Typing Test | Juliana Macasieb</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+<link rel="stylesheet" href="typing.css">
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a href="index.html" class="brand">Juliana <b>Macasieb</b></a>
+    <nav><a href="index.html">Home</a><a href="services.html">Services</a><a href="typing.html" class="on">Typing test</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="eyebrow mono">// how fast are you?</p>
+  <h1>typing<span class="grad"> test</span></h1>
+
+  <div class="bar">
+    <div class="modes" id="modes" role="group" aria-label="Test length">
+      <button data-t="15">15s</button><button data-t="30" class="on">30s</button><button data-t="60">60s</button>
+    </div>
+    <div class="live mono"><span id="timer">30</span><small>sec</small><span class="sep"></span><span id="liveWpm">0</span><small>wpm</small></div>
+  </div>
+
+  <div class="stage" id="stage" tabindex="-1">
+    <div class="words" id="words"></div>
+    <div class="focus-hint" id="hint"><i class="bx bx-pointer"></i>Click here or just start typing</div>
+    <input id="inp" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Type here">
+  </div>
+
+  <div class="controls mono">
+    <button id="restart" class="btn"><i class="bx bx-refresh"></i>Restart <kbd>Tab</kbd></button>
+    <span class="best" id="best"></span>
+  </div>
+
+  <section class="result" id="result" hidden>
+    <div class="big">
+      <div><small>wpm</small><b id="rWpm">0</b></div>
+      <div><small>accuracy</small><b id="rAcc">0%</b></div>
+    </div>
+    <div class="grid mono">
+      <div><small>raw</small><b id="rRaw">0</b></div>
+      <div><small>characters</small><b id="rChars">0</b></div>
+      <div><small>words</small><b id="rWords">0</b></div>
+      <div><small>time</small><b id="rTime">0s</b></div>
+    </div>
+    <canvas id="chart" height="160" aria-label="Speed over time"></canvas>
+    <p class="msg" id="rMsg"></p>
+    <div class="actions"><button class="btn" id="again"><i class="bx bx-refresh"></i>Try again</button><a class="btn ghost" href="index.html#contact"><i class="bx bx-message-dots"></i>Say hello</a></div>
+  </section>
+</main>
+
+<footer><div class="wrap"><p>Copyright © 2026 Juliana Macasieb. All rights reserved.</p></div></footer>
+<script src="typing.js"></script>
+</body>
+</html>

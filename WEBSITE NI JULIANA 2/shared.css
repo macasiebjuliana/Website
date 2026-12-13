@@ -1,0 +1,128 @@
+/* ==========================================================
+   shared.css  -  left sidebar + typing test overlay
+   Used by index.html and services.html (load it AFTER the page's own css)
+   Needs these tokens: --bg2 --line --line2 --p --p2 --text --mute --mono
+   ========================================================== */
+:root{--side:264px;--bad:#ff6b8b}
+html.lock{overflow:hidden}
+:where(button){font-family:inherit}
+:focus-visible{outline:2px solid var(--p2);outline-offset:2px}
+.btn.full{width:100%;justify-content:center}
+@keyframes tt-bl{50%{opacity:0}}
+
+/* page content sits to the right of the sidebar */
+.page-shell{margin-left:var(--side)}
+
+/* ==========================================================
+   SIDEBAR
+   ========================================================== */
+.brand{font-weight:800;font-size:18px;letter-spacing:-.02em}
+.brand b{color:var(--p)}
+
+.side{position:fixed;inset:0 auto 0 0;width:var(--side);z-index:60;display:flex;flex-direction:column;
+  padding:22px 16px 14px;border-right:1px solid var(--line);background:rgba(11,7,20,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);overflow-y:auto}
+.side .brand{padding:0 10px}
+.side .status{display:flex;align-items:center;gap:8px;padding:0 10px;margin:4px 0 14px;font-family:var(--mono);font-size:11.5px;color:var(--mute)}
+.dot{width:7px;height:7px;border-radius:50%;background:#7CFF9B;box-shadow:0 0 0 0 rgba(124,255,155,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 7px rgba(124,255,155,0)}100%{box-shadow:0 0 0 0 rgba(124,255,155,0)}}
+
+.nav-group{display:grid;gap:1px;padding:10px 0;border-top:1px solid var(--line)}
+.nav-label{padding:0 10px 6px;font-size:12px;color:var(--mute);opacity:.8}
+.nav-link{position:relative;display:flex;align-items:center;gap:12px;padding:6px 10px;border-radius:9px;font-size:14.5px;color:var(--mute);transition:.2s}
+.nav-link i{font-size:18px;color:var(--p2);opacity:.75;transition:.2s}
+.nav-link:hover{background:rgba(171,61,245,.09);color:var(--text)}
+.nav-link:hover i{opacity:1}
+.nav-link.active{background:rgba(171,61,245,.16);color:var(--p2)}
+.nav-link.active i{opacity:1}
+.nav-link.active::before{content:'';position:absolute;left:-16px;top:8px;bottom:8px;width:3px;border-radius:0 3px 3px 0;background:var(--p);box-shadow:0 0 10px var(--p)}
+
+/* "on this page" links get a dot that lights up as you scroll */
+.nav-link.sub{padding-left:12px;font-size:13.5px}
+.nav-link.sub::before{content:'';width:6px;height:6px;border-radius:50%;border:1px solid var(--line2);transition:.2s}
+.nav-link.sub.on{color:var(--p2)}
+.nav-link.sub.on::before{background:var(--p);border-color:var(--p);box-shadow:0 0 8px var(--p)}
+
+.side-foot{margin-top:auto;display:grid;gap:12px;padding-top:14px;border-top:1px solid var(--line)}
+.tool{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:10px;
+  background:rgba(171,61,245,.06);color:var(--mute);font-size:13.5px;cursor:pointer;transition:.25s}
+.tool>span:first-child{display:inline-flex;align-items:center;gap:10px}
+.tool i{font-size:18px;color:var(--p2)}
+.tool:hover{border-color:var(--p);color:var(--text);box-shadow:0 0 16px rgba(171,61,245,.35)}
+.keys{display:inline-flex;gap:4px}
+kbd{font:11px var(--mono);border:1px solid var(--line2);border-radius:5px;padding:0 6px;color:var(--p2);background:rgba(171,61,245,.08)}
+
+.side .socials{display:flex;gap:8px;margin-bottom:0}
+.side .socials a{flex:1;width:auto;height:34px;border:1px solid var(--line);border-radius:9px;display:grid;place-items:center;font-size:18px;color:var(--p2);transition:.25s}
+.side .socials a:hover{background:var(--p);color:#0b0714;border-color:var(--p);transform:translateY(-2px)}
+
+/* mobile top bar + drawer */
+.topbar{display:none}
+.scrim{display:none}
+.icon-btn{background:none;border:1px solid var(--line);border-radius:10px;width:40px;height:40px;display:grid;place-items:center;font-size:24px;color:var(--p2);cursor:pointer}
+
+.nav-link.on:not(.sub){background:rgba(171,61,245,.16);color:var(--p2)}
+.nav-link.on:not(.sub) i{opacity:1}
+
+/* ==========================================================
+   TYPING TEST OVERLAY
+   ========================================================== */
+.tt{position:fixed;inset:0;z-index:300;display:grid;place-items:center;padding:24px;background:rgba(7,3,14,.9);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);opacity:0;visibility:hidden;transition:opacity .25s,visibility 0s .25s}
+.tt.open{opacity:1;visibility:visible;transition:opacity .25s}
+.tt-x{position:absolute;top:18px;right:18px;width:40px;height:40px;display:grid;place-items:center;border:1px solid var(--line);border-radius:10px;
+  background:none;font-size:24px;color:var(--mute);cursor:pointer;transition:.2s}
+.tt-x:hover{color:var(--text);border-color:var(--p)}
+.tt-inner{width:min(880px,100%)}
+
+.tt-stats{display:flex;justify-content:center;gap:clamp(28px,7vw,64px);margin-bottom:clamp(24px,5vh,48px);text-align:center}
+.tt-stats div{position:relative}
+.tt-stats b{font-size:clamp(28px,5vw,38px);font-weight:600;line-height:1;color:var(--text);letter-spacing:-.02em}
+.tt-stats em{font-style:normal;font-size:14px;color:var(--mute);margin-left:2px}
+.tt-stats span{display:block;margin-top:6px;font-size:11.5px;color:var(--mute)}
+
+.tt-text{font-size:clamp(17px,2.5vw,24px);line-height:1.9;color:rgba(165,151,189,.4);min-height:calc(1.9em * 3);user-select:none;word-break:keep-all}
+.tt-text .w{display:inline-block}
+.tt-text .c{position:relative;display:inline-block;transition:color .08s}
+.tt-text .c.sp{width:1ch}
+.tt-text .c.ok{color:var(--text)}
+.tt-text .c.bad{color:var(--bad);background:rgba(255,107,139,.14);border-radius:3px}
+.tt-text .c.sp.bad{background:rgba(255,107,139,.3)}
+.tt-text .c.cur::before{content:'';position:absolute;left:-1px;top:.2em;bottom:.2em;width:2px;border-radius:2px;background:var(--p2);box-shadow:0 0 10px var(--p);animation:tt-bl 1s steps(1) infinite}
+.tt.started .c.cur::before{animation:none}
+
+.tt-done{margin-top:14px;font-family:var(--mono);font-size:14px;color:var(--p2)}
+.tt-done[hidden]{display:none}
+.tt input{position:fixed;left:0;bottom:0;width:1px;height:1px;opacity:0;pointer-events:none}
+
+/* on-screen keyboard */
+.kb{display:grid;gap:8px;justify-items:center;margin-top:clamp(24px,5vh,44px)}
+.kb-row{display:flex;gap:8px}
+.key{display:grid;place-items:center;width:38px;height:38px;border-radius:9px;border:1px solid var(--line);border-bottom-width:3px;background:rgba(171,61,245,.06);
+  color:var(--mute);font:12px var(--mono);transition:background .12s,border-color .12s,color .12s,box-shadow .12s,transform .08s}
+.key.space{width:240px;font-size:11px;letter-spacing:.04em}
+.key.next{color:#fff;font-weight:600;border-color:var(--p2);background:rgba(171,61,245,.28);box-shadow:0 0 18px rgba(171,61,245,.5)}
+.key.hit{transform:translateY(2px);border-bottom-width:1px;background:rgba(171,61,245,.5);color:#fff}
+.key.miss{border-color:var(--bad);color:var(--bad);background:rgba(255,107,139,.14)}
+
+.tt-hints{display:flex;justify-content:center;gap:22px;margin-top:clamp(20px,4vh,34px);font-size:12.5px;color:var(--mute)}
+.tt-hints button{color:var(--mute);font:inherit;display:inline-flex;align-items:center;gap:8px;background:none;border:0;cursor:pointer;transition:.2s}
+.tt-hints button:hover{color:var(--text)}
+
+
+/* ---------- responsive ---------- */
+@media (max-width:900px){
+  .page-shell{margin-left:0}
+  .topbar{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:10px 20px;
+    border-bottom:1px solid var(--line);background:rgba(11,7,20,.8);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+  .side{width:min(300px,86vw);transform:translateX(-100%);visibility:hidden;transition:transform .3s ease,visibility 0s .3s;background:rgba(11,7,20,.97)}
+  .side.open{transform:none;visibility:visible;transition:transform .3s ease}
+  .scrim{display:block;position:fixed;inset:0;z-index:55;background:rgba(5,2,12,.7);opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .3s}
+  .scrim.open{opacity:1;visibility:visible;transition:opacity .3s}
+}
+@media (max-width:640px){
+  .kb{display:none}
+  .tt{align-items:start;padding-top:14vh}
+}
+@media (prefers-reduced-motion:reduce){
+  .side,.tt,.scrim,.dot{animation:none!important;transition:none!important}
+}
