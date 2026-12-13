@@ -1,4 +1,4 @@
-/* ===== settings: put your email here to show the copy / open mail buttons ===== */
+/* ===== settings: put your email here to show 'Prefer email?' under the contact form ===== */
 const EMAIL = '';
 
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
@@ -59,9 +59,8 @@ addEventListener('keydown',e=>{
 /* toast */
 function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2200)}
 
-/* email (only if you set EMAIL above) */
-if(EMAIL){$('#mail').style.display='flex';$('#mailText').textContent=EMAIL;$('#openMail').href='mailto:'+EMAIL;
- $('#copyMail').onclick=()=>navigator.clipboard.writeText(EMAIL).then(()=>toast('Email copied'))}
+/* email (only if you set EMAIL at the top of this file) */
+if(EMAIL){$('#prefer').hidden=false;$('#mailLink').textContent=EMAIL;$('#mailLink').href='mailto:'+EMAIL}
 
 /* github repos */
 fetch('https://api.github.com/users/macasiebjuliana/repos?sort=updated&per_page=5').then(r=>r.ok?r.json():Promise.reject()).then(rs=>{

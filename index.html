@@ -53,8 +53,8 @@
 
     <div class="socials">
       <a href="https://github.com/macasiebjuliana" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bx bxl-github"></i></a>
-      <a href="https://www.linkedin.com/in/julianamacasieb/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
-      <a href="https://instagram.com/askjeymz" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bx bxl-instagram"></i></a>
+      <a href="https://linkedin.com/julianamacasieb" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+      <a href="https://instagram.com/simplyjeyms_" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bx bxl-instagram"></i></a>
       <a href="https://www.facebook.com/jm.macasieb.77" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bx bxl-facebook"></i></a>
     </div>
 
@@ -67,7 +67,7 @@
 <main class="wrap" id="top">
   <!-- Hero -->
   <div class="hero rv">
-    <div class="avatar"><img src="image1.jpg" alt="Juliana Macasieb"></div>
+    <div class="avatar"><img src="image.jpg" alt="Juliana Macasieb"></div>
     <div>
       <div class="status"><span class="dot"></span>open to opportunities</div>
       <h1>Juliana <span>Macasieb</span></h1>
@@ -155,19 +155,46 @@
   </section>
 
   <!-- 07 -->
-  <section class="s hello" id="contact">
+  <section class="s" id="contact">
     <div class="sh rv"><span class="n">07</span><h2>Contact</h2></div>
-    <div class="rv">
-      <h2>say hello</h2>
-      <p>Have a project, a question, or just want to connect? Send me a message.</p>
-      <div class="mail" id="mail"><code id="mailText"></code><button class="btn ghost" id="copyMail"><i class="bx bx-copy"></i>Copy</button><a class="btn ghost" id="openMail"><i class="bx bx-envelope"></i>Open mail</a></div>
-      <form action="https://formspree.io/f/xbdazlve" method="POST">
-        <input type="text" name="name" placeholder="Full name" required>
-        <input type="email" name="email" placeholder="Email address" required>
-        <input class="full" type="text" name="subject" placeholder="Subject" required>
-        <textarea class="full" name="message" rows="6" placeholder="Your message..." required></textarea>
+
+    <div class="cform rv">
+      <div class="cform-head">
+        <div>
+          <p class="cform-eyebrow mono">contact</p>
+          <h3>say hello</h3>
+          <p>Have a project, a question, or just want to connect? Share the essentials and I'll reply with next steps. The more context you include, the more useful my first response can be.</p>
+        </div>
+        <i class="bx bx-message-square-detail" aria-hidden="true"></i>
+      </div>
+
+      <form class="cform-body" action="https://formspree.io/f/xbdazlve" method="POST">
+        <input type="hidden" name="_subject" value="New message from julianamacasieb portfolio">
+        <div class="cform-grid">
+          <label class="f"><span>Name <em>*</em></span><input type="text" name="name" placeholder="Your name" required></label>
+          <label class="f"><span>Email <em>*</em></span><input type="email" name="email" placeholder="you@company.com" required></label>
+          <label class="f"><span>Company / organization</span><input type="text" name="organization" placeholder="Optional"></label>
+          <label class="f"><span>What can I help with? <em>*</em></span><input type="text" name="help" placeholder="e.g. website, RFID system, photo shoot" required></label>
+          <label class="f"><span>Budget range</span>
+            <select name="budget">
+              <option value="" selected>Select one (optional)</option>
+              <option>Not sure yet</option>
+              <option>Under P1,000</option>
+              <option>P1,000 - P5,000</option>
+              <option>P5,000 - P15,000</option>
+              <option>P15,000+</option>
+            </select>
+          </label>
+          <label class="f"><span>Ideal timeline</span><input type="text" name="timeline" placeholder="e.g. next month, flexible"></label>
+          <label class="f wide"><span>Project details <em>*</em></span><textarea name="message" rows="6" placeholder="What are you working on, who is it for, and what would a successful outcome look like?" required></textarea></label>
+        </div>
         <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
-        <div class="full"><button class="btn" type="submit"><i class="bx bx-send"></i>Send message</button></div>
+
+        <p class="cform-fine">Please don't include passwords, API keys, or other sensitive information.</p>
+        <div class="cform-foot">
+          <p class="cform-prefer" id="prefer" hidden>Prefer email? <a id="mailLink"></a></p>
+          <button class="btn" type="submit">Send inquiry<i class="bx bx-right-arrow-alt"></i></button>
+        </div>
       </form>
     </div>
   </section>
